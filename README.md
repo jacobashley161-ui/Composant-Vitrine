@@ -98,19 +98,6 @@ index.html
 3. Ouvrir `vitrine.html`.
 4. Cliquer sur **Open with Live Server**.
 
-### Avec Python
-
-Depuis la racine du projet :
-
-```powershell
-python -m http.server 8000
-```
-
-Puis ouvrir :
-
-- <http://localhost:8000/vitrine.html>
-- <http://localhost:8000/index.html>
-
 ## Responsive
 
 Les principales adaptations sont définies dans `style.css` :
@@ -165,15 +152,15 @@ Pour un résumé de la démarche et des vérifications, consulter [fiche-portfol
 
 | Critère | Niveau | Justification / Preuve |
 | :--- | :--- | :--- |
-| **Analyse de l'existant** | Acquis | J'ai identifié 3 défauts concrets avec des captures d'écran avant/après. |
-| **HTML sémantique** | Acquis | J'ai utilisé les balises `header`, `main`, `section`, `footer` et j'ai géré les attributs `aria` pour l'accessibilité. |
-| **CSS & Responsive** | Acquis | Le site s'affiche correctement sur mobile, tablette et ordinateur (menu burger, grilles adaptatives). |
-| **JavaScript natif** | Acquis | J'ai codé le menu, l'accordéon de la FAQ et les carrousels sans aucune bibliothèque externe. |
-| **Accessibilité** | Acquis | J'ai obtenu un score de 95/100 sur Lighthouse et j'ai vérifié la navigation au clavier. |
-| **Performance** | En cours | Le score Lighthouse est passé de 45 à 75. C'est mieux, mais je pourrais encore optimiser le poids des images pour aller plus haut. |
-| **Gestion de projet (Git)** | Acquis | Mon code est versionné sur GitHub et le site est publié en ligne sur Netlify. |
-| **Documentation (README)** | Acquis | Le README explique le projet, les fonctionnalités et comment lancer le site. |
-| **Communication (Pitch)** | En cours | J'ai préparé mon script d'une minute, mais j'ai encore un peu de stress à l'oral. |
+| **Analyse de l'existant** | ... | ... |
+| **HTML sémantique** | ... | ... |
+| **CSS & Responsive** | ... | ... |
+| **JavaScript natif** | ... | ... |
+| **Accessibilité** | ... | ... |
+| **Performance** | ... | ... |
+| **Gestion de projet (Git)** | ... | ... |
+| **Documentation (README)** | ... | ... |
+| **Communication (Pitch)** | ... | ... |
 
 ## Fiche Portfolio (5 lignes)
 
