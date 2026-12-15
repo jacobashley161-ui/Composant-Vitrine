@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6f806e">
+  <meta name="description" content="Étude de refonte du site Environnement Design : analyse, propositions et comparaisons avant/après.">
+  <title>Étude de refonte web — Environnement Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="etude-refonte.css">
+</head>
+<body>
+  <div class="study-note">Projet d’étude non officiel — réinterprétation pédagogique</div>
+
+  <main class="study-page">
+    <header class="study-header">
+      <a class="button back-link" href="vitrine.html">← Voir la vitrine améliorée</a>
+      <h1>Environnement Design</h1>
+      <p>LIVRABLE D’ÉTUDE — REFONTE ET OPTIMISATION WEB</p>
+    </header>
+
+    <section class="study-section" aria-labelledby="company-title">
+      <h2 id="company-title">1. Entreprise choisie : Environnement Design</h2>
+      <div class="company-card">
+        <p>Entreprise spécialisée dans l’architecture d’intérieur, la maîtrise d’ouvrage et l’aménagement d’espaces durables en Guadeloupe.</p>
+        <p><strong>Objectif de l’étude :</strong> analyser l’existant, identifier trois points d’amélioration ergonomiques et proposer une réintégration accessible, structurée et adaptée aux écrans.</p>
+      </div>
+    </section>
+
+    <section class="study-section" aria-labelledby="issues-title">
+      <h2 id="issues-title">2. Sections existantes et trois défauts concrets</h2>
+      <p class="section-lead">Les trois constats ci-dessous reprennent les problèmes identifiés au cours de la refonte.</p>
+      <div class="issues-grid">
+        <article class="issue-card">
+          <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <div class="issue-preview"><img src="IMG/Capture_section_service-avant.png" alt="Aperçu de la section des services avant sa réorganisation"></div>
+          <p class="issue-description"><strong class="issue-number">Défaut 1 — Lisibilité :</strong> présentation des services trop textuelle, sans repères visuels suffisamment marqués.</p>
+        </article>
+        <article class="issue-card">
+          <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <div class="issue-preview"><div class="issue-footer-preview" role="img" aria-label="Schéma d’informations de pied de page regroupées sans hiérarchie claire"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <p class="issue-description"><strong class="issue-number">Défaut 2 — Présentation :</strong> pied de page à mieux hiérarchiser pour rendre les coordonnées et les liens plus faciles à repérer.</p>
+        </article>
+        <article class="issue-card">
+          <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <div class="issue-preview"><img src="IMG/Capture_site.png" alt="Aperçu du site existant illustrant un contenu à adapter aux écrans mobiles"></div>
+          <p class="issue-description"><strong class="issue-number">Défaut 3 — Navigation :</strong> sur mobile, améliorer la disposition de l’en-tête et du pied de page pour faciliter la navigation et l’accès au devis.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="study-section" aria-labelledby="proposal-title">
+      <h2 id="proposal-title">3. Les trois améliorations proposées</h2>
+      <p class="section-lead">Les trois propositions ci-dessous résument les améliorations prévues.</p>
+      <div class="improvements">
+        <article class="improvement">
+          <h3>3.1 — Des services en cartes illustrées</h3>
+          <p>Des images discrètes, des descriptions courtes et des boutons « En savoir plus » alignés facilitent le repérage sans alourdir la page.</p>
+        </article>
+        <article class="improvement">
+          <h3>3.2 — Un pied de page organisé en colonnes sur ordinateur</h3>
+          <p>La navigation, les coordonnées et le financement sont séparés en rubriques immédiatement identifiables.</p>
+        </article>
+        <article class="improvement">
+          <h3>3.3 — Un en-tête et un pied de page adaptés au mobile</h3>
+          <p>Sur petit écran, le logo reste à gauche, le menu hamburger au centre et l’accès au devis à droite. Le pied de page s’organise en blocs faciles à parcourir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="study-section" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">4. Comparaison avant / après</h2>
+      <p class="section-lead">Chaque emplacement est prévu pour recevoir une image avant ou après.</p>
+      <div class="comparison-list">
+        <article class="comparison-item">
+          <h3>4.1 — Présentation des services</h3>
+          <div class="comparison-pair">
+            <figure class="comparison-figure">
+              <figcaption>Avant</figcaption>
+              <div class="comparison-visual">
+                <img src="IMG/Capture_section_service-avant.png" alt="Capture avant la réorganisation de la section des services">
+              </div>
+            </figure>
+            <span class="comparison-arrow" aria-hidden="true">→</span>
+            <figure class="comparison-figure after">
+              <figcaption>Après</figcaption>
+              <div class="comparison-visual">
+                <img src="IMG/Capture_section_service-apres.png" alt="Capture après la réorganisation de la section des services">
+              </div>
+            </figure>
+          </div>
+          <p class="comparison-note">Les cartes rendent les prestations plus faciles à parcourir et à comparer, sans donner trop de place aux images.</p>
+        </article>
+
+        <article class="comparison-item">
+          <h3>4.2 — Organisation du pied de page sur ordinateur</h3>
+          <div class="comparison-pair">
+            <figure class="comparison-figure">
+              <figcaption>Avant</figcaption>
+              <div class="comparison-visual image-placeholder" role="img" aria-label="Emplacement pour l’image du pied de page avant sa réorganisation">
+                <img src="IMG/Capture_footer-avant.png" alt="Capture du pied de page avant sa réorganisation">
+              </div>
+            </figure>
+            <span class="comparison-arrow" aria-hidden="true">→</span>
+            <figure class="comparison-figure after">
+              <figcaption>Après</figcaption>
+              <div class="comparison-visual image-placeholder" role="img" aria-label="Emplacement pour l’image du pied de page après sa réorganisation">
+                <img src="IMG/Capture_footer-apres.png" alt="Capture du pied de page après sa réorganisation">
+              </div>
+            </figure>
+          </div>
+          <p class="comparison-note">Une hiérarchie en colonnes rend la navigation et les coordonnées plus visibles.</p>
+        </article>
+
+        <article class="comparison-item">
+          <h3>4.3 — En-tête et pied de page adaptés au mobile</h3>
+          <div class="comparison-pair">
+            <figure class="comparison-figure">
+              <figcaption>Avant</figcaption>
+              <div class="comparison-visual image-pair" role="group" aria-label="Deux captures avant l’adaptation aux écrans mobiles">
+                <img src="IMG/Capture_footer_responsive-avant.png" alt="Pied de page mobile avant sa réorganisation">
+                <img src="IMG/Capture_header_responsive-avant.png" alt="En-tête mobile avant sa réorganisation">
+              </div>
+            </figure>
+            <span class="comparison-arrow" aria-hidden="true">→</span>
+            <figure class="comparison-figure after">
+              <figcaption>Après</figcaption>
+              <div class="comparison-visual image-pair" role="group" aria-label="Deux captures après l’adaptation aux écrans mobiles">
+                <img src="IMG/Capture_footer_responsive-apres.png" alt="Pied de page mobile après sa réorganisation">
+                <img src="IMG/Capture_header_responsive-apres.png" alt="En-tête mobile après sa réorganisation">
+              </div>
+            </figure>
+          </div>
+          <p class="comparison-note">L’en-tête facilite l’accès au menu et au devis, tandis que le pied de page s’organise en blocs lisibles.</p>
+        </article>
+
+        <article class="comparison-item">
+          <h3>4.4 — Audits Lighthouse : performances et accessibilité</h3>
+          <div class="comparison-pair">
+            <figure class="comparison-figure">
+              <figcaption>Avant</figcaption>
+              <div class="comparison-visual">
+                <img src="IMG/Capture_lighthouse-site-officiel.png" alt="Scores Lighthouse du site original : Performance 45, Accessibilité 92, Bonnes pratiques 77, SEO 92">
+              </div>
+            </figure>
+            <span class="comparison-arrow" aria-hidden="true">→</span>
+            <figure class="comparison-figure after">
+              <figcaption>Après</figcaption>
+              <div class="comparison-visual">
+                <img src="IMG/Capture_lighthouse-ameliore.png" alt="Scores Lighthouse de ma version : Performance 75, Accessibilité 95, Bonnes pratiques 96, SEO 100">
+              </div>
+            </figure>
+          </div>
+          <p class="comparison-note">Les audits Lighthouse illustrent les progrès de la refonte : les performances passent de 45 à 75, les bonnes pratiques de 77 à 96, et le référencement naturel atteint 100/100.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="study-section" aria-labelledby="recommendations-title">
+      <h2 id="recommendations-title">5. Recommandations pour Environnement Design</h2>
+      <div class="recommendation">
+        <p><strong>Recommandations clés :</strong> conserver une hiérarchie visuelle aérée, illustrer les services sans surcharger les cartes, renforcer l’accès aux coordonnées et au devis, et vérifier les contrastes, la navigation au clavier ainsi que le comportement du site sur plusieurs tailles d’écran.</p>
+      </div>
+    </section>
+
+    <section class="study-section study-cta" aria-labelledby="study-cta-title">
+      <h2 id="study-cta-title">Découvrir le résultat</h2>
+      <p class="section-lead">Pour découvrir l’intégration finale et tester son affichage sur mobile, le menu et les animations :</p>
+      <a class="button" href="vitrine.html">Accéder à la vitrine complète →</a>
+    </section>
+
+    <footer class="study-footer">Étude de présentation — Environnement Design · Guadeloupe</footer>
+  </main>
+</body>
+</html>
