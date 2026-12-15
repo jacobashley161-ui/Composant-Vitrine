@@ -82,13 +82,13 @@ Composant_Vitrine/
 Ouvrir directement :
 
 ```text
-vitrine.html
+https://cuddly-acorn-qv46997xj642494v-5500.app.github.dev/vitrine.html
 ```
 
 Pour consulter l'étude de refonte :
 
 ```text
-index.html
+https://cuddly-acorn-qv46997xj642494v-5500.app.github.dev/
 ```
 
 ### Avec Visual Studio Code
@@ -169,9 +169,13 @@ Pour le projet R3.12, j'ai choisi l'entreprise Environnement Design (architectur
 ## Pitch oral (environ une minute)
 
 Bonjour, pour ce projet R3.12, j'ai choisi de travailler sur le site de l'entreprise **Environnement Design**, spécialisée dans l'architecture intérieure en Guadeloupe.
- En analysant leur site actuel, j'ai identifié trois défauts majeurs : une section "Services" trop textuelle et difficile à lire, un pied de page mal organisé, et un header sur mobile qui rendait l'accès au devis compliqué.
+
+En analysant leur site actuel, j'ai identifié trois défauts majeurs : une section "Services" trop textuelle et difficile à lire, un pied de page mal organisé, et un header sur mobile qui rendait l'accès au devis compliqué.
+
 Pour corriger cela, j'ai recréé ces composants en **HTML, CSS et JavaScript natifs**. J'ai transformé les services en cartes illustrées, structuré le footer en colonnes claires, et repensé le menu mobile avec un bouton burger accessible.
+
 J'ai ensuite validé mon travail avec **Google Lighthouse** : les performances sont passées de 45 à 75, et l'accessibilité de 92 à 95.
+
 Ce projet m'a permis de consolider mes compétences en intégration responsive et en accessibilité. L'ensemble du code est documenté sur mon dépôt GitHub et le site est en ligne sur Netlify. Je vous remercie.
 
 ## Licence

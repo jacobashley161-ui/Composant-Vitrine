@@ -215,6 +215,8 @@ button { font: inherit; }
   text-shadow: none;
 }
 
+.study-note { padding: 8px 20px; color: #fff; background: #20221f; text-align: center; font-size: 13px; font-weight: 600; }
+
 .intro {
   min-height: 700px;
   padding-block: 88px;
